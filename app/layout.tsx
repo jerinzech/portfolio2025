@@ -18,8 +18,8 @@ const alexandria = Alexandria({
 });
 
 export const metadata: Metadata = {
-  title: "Jerin's Portfolio",
-  description: "Creative Developer Portfolio",
+  title: "Jerin James | Creative Developer",
+  description: "Jertin's Creative Developer Portfolio",
 };
 
 export default function RootLayout({
