@@ -111,7 +111,7 @@ function CFHomepage() {
                 hover:shadow-[0_10px_20px_rgba(240,238,233,0.2)]
           ">Github </a> </span>,
             <span style={{ fontWeight: 'bolder' }}><a
-              href="https://linkedin.com"
+              href="resume.pdf"
               target="_blank"
               rel="noreferrer"
               className="
