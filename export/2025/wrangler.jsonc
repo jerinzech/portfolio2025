@@ -1,0 +1,13 @@
+{
+	"name": "jerinwebsite-2025",
+	"compatibility_date": "2026-08-28",
+	"assets": {
+		"directory": "./build"
+	},
+	"routes": [
+		{
+			"pattern": "2025.jerin.fyi",
+			"custom_domain": true
+		}
+	]
+}

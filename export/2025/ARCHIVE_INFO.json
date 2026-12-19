@@ -1,0 +1,22 @@
+{
+	"year": "2025",
+	"subdomain": "2025.jerin.fyi",
+	"summary": "Minimal dark-mode editorial portfolio on a noisy 48px glowing blueprint grid featuring a Grenoble watercolor hero, Bricolage Grotesque typography, and a live IBM Plex Mono clock.",
+	"stack": "SvelteKit 2 + Svelte 5 (static export) + Tailwind CSS 4 + Vite 8",
+	"packageManager": "bun",
+	"installCommand": "bun install",
+	"buildCommand": "bun run build",
+	"outputDir": "./build",
+	"isSpa": false,
+	"includesPrebuiltOutput": false,
+	"archiveBannerEntry": "src/routes/+layout.svelte",
+	"buildVerified": true,
+	"oversizedFilesOver25MB": [],
+	"notes": [
+		"Switched from @sveltejs/adapter-cloudflare to @sveltejs/adapter-static with prerender = true in src/routes/+layout.js because the site has no server routes.",
+		"Loads Bricolage Grotesque and IBM Plex Mono from Google Fonts (falls back to system sans/mono if offline).",
+		"External links point to LinkedIn, GitHub, and a Google Photos gallery; resume is served locally from /resume.pdf.",
+		"Archive banner pill can be injected in src/routes/+layout.svelte (or raw HTML in src/app.html).",
+		"Unused legacy BentoGrid components remain in src/lib/components/bento/ and are not rendered on the homepage."
+	]
+}
