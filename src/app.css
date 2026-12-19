@@ -3,14 +3,14 @@
 @theme {
 	--color-background: #0a0a0a;
 	--color-foreground: #f0eee9;
-	--font-alexandria: 'Alexandria', Arial, Helvetica, sans-serif;
-	--font-geist-sans: 'Geist', sans-serif;
-	--font-geist-mono: 'Geist Mono', monospace;
+	--font-sans: 'Bricolage Grotesque', ui-sans-serif, system-ui, sans-serif;
+	--font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
 }
 
 :root {
 	--background: #0a0a0a;
 	--foreground: #f0eee9;
+	--mesh-size: 48px;
 }
 
 * {
@@ -20,5 +20,5 @@
 body {
 	background: var(--background);
 	color: var(--foreground);
-	font-family: var(--font-alexandria);
+	font-family: var(--font-sans);
 }

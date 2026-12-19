@@ -23,10 +23,10 @@
 
 {#if time}
 	<footer
-		class="flex flex-row items-center justify-center font-['Alexandria'] text-[15px] font-normal tracking-[-0.04em] lg:text-[16px]"
+		class="site-footer flex flex-row items-center justify-center font-mono text-[13px] font-light tracking-[-0.01em] lg:text-[14px]"
 	>
-		{dateString}
-		<span class="mx-8">|</span>
-		{time}
+		<span class="site-footer-date">{dateString}</span>
+		<span class="site-footer-separator mx-8">|</span>
+		<span class="site-footer-time tabular-nums">{time}</span>
 	</footer>
 {/if}
