@@ -98,6 +98,7 @@
 	aria-hidden="true"
 	bind:this={container}
 >
+	<div class="mesh-background-noise"></div>
 	<div class="mesh-background-base"></div>
 	<div class="mesh-background-glow" style:opacity={visible ? 1 : 0}></div>
 	<div class="mesh-background-bloom" style:opacity={visible ? 1 : 0}></div>
@@ -115,6 +116,16 @@
 	.mesh-background-bloom {
 		position: absolute;
 		inset: 0;
+	}
+
+	.mesh-background-noise {
+		position: absolute;
+		inset: 0;
+		background-image: url('/noiselayer.png');
+		background-size: cover;
+		background-position: center;
+		background-repeat: no-repeat;
+		opacity: 0.75;
 	}
 
 	.mesh-background-base {
