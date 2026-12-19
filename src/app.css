@@ -1,0 +1,24 @@
+@import 'tailwindcss';
+
+@theme {
+	--color-background: #0a0a0a;
+	--color-foreground: #f0eee9;
+	--font-alexandria: 'Alexandria', Arial, Helvetica, sans-serif;
+	--font-geist-sans: 'Geist', sans-serif;
+	--font-geist-mono: 'Geist Mono', monospace;
+}
+
+:root {
+	--background: #0a0a0a;
+	--foreground: #f0eee9;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	background: var(--background);
+	color: var(--foreground);
+	font-family: var(--font-alexandria);
+}
